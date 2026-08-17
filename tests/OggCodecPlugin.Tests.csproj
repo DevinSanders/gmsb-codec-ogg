@@ -17,7 +17,7 @@
          ExcludeAssets="runtime" (the host supplies them live). The standalone
          test host has no host, so reference both directly to get the runtime
          DLLs on disk. -->
-    <PackageReference Include="NAudio.Core" Version="2.3.0" />
+    <PackageReference Include="NAudio.Core" Version="3.0.0" />
     <PackageReference Include="SoundBoard.PluginApi" Version="1.0.0-beta.1" />
   </ItemGroup>
 
